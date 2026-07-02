@@ -1,3 +1,5 @@
+**Copyright © 2026 Amirsam Azmoodeh. All Rights Reserved.**
+
 # 🔐 ASA-Crypt
 
 ### *Advanced Secure Authenticated Cryptography with Integrated Replay Protection*
