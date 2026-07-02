@@ -1,0 +1,18 @@
+# Core requirements (no external dependencies)
+# ASA-Crypt uses only Python standard library
+
+# For development
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=22.0.0
+isort>=5.10.0
+mypy>=1.0.0
+flake8>=6.0.0
+
+# For benchmarking
+psutil>=5.9.0
+cryptography>=39.0.0
+
+# For documentation
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.0.0
